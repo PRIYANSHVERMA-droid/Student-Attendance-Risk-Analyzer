@@ -1,0 +1,21 @@
+day,time_slot,code,class_type,room,faculty
+Monday,08:20 AM - 09:20 AM,2026MATH102,Lecture,P-CC-315,Anu Rani
+Monday,11:35 AM - 12:35 PM,2026CSAE101,Lecture,P-CC-121,Atul Kumar Srivastava
+Monday,01:45 PM - 02:45 PM,2026CSAE100,Lecture,P-LH-102,Aanchal
+Monday,02:50 PM - 03:50 PM,TREP101,Tutorial,P-LA-307,Nidhi / Surendra Tripathi
+Tuesday,08:20 AM - 09:20 AM,2026EECE110,Lecture,P-CB-205,Umesh Sharma
+Tuesday,09:25 AM - 10:25 AM,2026MATH102,Tutorial,B-TR-308,Vidhi Tayal
+Tuesday,12:40 PM - 01:40 PM,2026CSAE100,Practical,P-LA-308,Manoj Kumar
+Tuesday,01:45 PM - 02:45 PM,2026CSAE100,Practical,P-LA-308,Manoj Kumar
+Tuesday,02:50 PM - 03:50 PM,2026MATH102,Lecture,P-CC-315,Anu Rani
+Wednesday,08:20 AM - 09:20 AM,2026FSWD100,Lecture,P-CC-017,Himanshu Sharma
+Wednesday,09:25 AM - 10:25 AM,2026MATH102,Lecture,P-CC-315,Anu Rani
+Wednesday,01:45 PM - 02:45 PM,2026CSAE101,Lecture,104-N-LH,Atul Kumar Srivastava
+Wednesday,03:55 PM - 04:55 PM,2026EECE110,Lecture,P-CC-121,Umesh Sharma
+Thursday,08:20 AM - 09:20 AM,2026CSAE100,Lecture,P-CC-018,Aanchal
+Thursday,12:40 PM - 01:40 PM,2026CSAE101,Practical,P-LA-107,Megha Sharma
+Thursday,01:45 PM - 02:45 PM,2026CSAE101,Practical,P-LA-107,Megha Sharma
+Friday,08:20 AM - 09:20 AM,2026EECE110,Practical,302-N-LA,Abhay Pratap Singh
+Friday,09:25 AM - 10:25 AM,2026EECE110,Practical,302-N-LA,Abhay Pratap Singh
+Friday,12:40 PM - 01:40 PM,2026ENVS151,Lecture,P-CB-304,Vaishali
+Friday,01:45 PM - 02:45 PM,2026EECE110,Tutorial,P-CA-309,Ishita Aggarwal

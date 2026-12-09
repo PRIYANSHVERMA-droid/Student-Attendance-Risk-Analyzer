@@ -1,0 +1,73 @@
+==================================================================================================
+ BENNETT UNIVERSITY - STUDENT ATTENDANCE RISK ANALYZER
+ BTech CSE | Semester 1 (Odd Sem AY 2026-27) | Course: 2026CSAE100
+==================================================================================================
+ Analysis Date : 24-11-2026 (Tuesday)   |   Target Criteria : 75.0%
+ Semester Span : 14-08-2026 to 03-12-2026
+ Remaining     : 7 teaching day(s) left (28 total classes)
+--------------------------------------------------------------------------------------------------
+Code        | Subject               | Att/Cond | Miss | Curr % | Rem | CanLeave |  MustAtt | Status    
+--------------------------------------------------------------------------------------------------
+2026CSAE100 | Comp. Thinking & Prog | 35/38    |    3 |  92.1% |   5 |        5 |        0 | SAFE      
+2026CSAE101 | Digital Design        | 38/43    |    5 |  88.4% |   7 |        7 |        0 | SAFE      
+2026MATH102 | Calculus              | 40/44    |    4 |  90.9% |   5 |        5 |        0 | SAFE      
+2026EECE110 | Intro to EEE          | 35/44    |    9 |  79.5% |   6 |        3 |        3 | BORDERLINE
+2026ENVS151 | Environmental Studies | 7/10     |    3 |  70.0% |   1 |        0 |  ALL(1)* | DEBAR RISK
+2026FSWD100 | Web Development       | 10/11    |    1 |  90.9% |   2 |        2 |        0 | SAFE      
+SPLA101     | Sports-I              | 0/0      |    0 |   0.0% |   1 |        0 |        1 | NO DATA   
+TREP101     | TREP                  | 8/10     |    2 |  80.0% |   1 |        0 |        1 | SAFE      
+--------------------------------------------------------------------------------------------------
+OVERALL     | All Subjects Weighted | 173/200  |   27 |  86.5% |  28 |       28 |        0 | SAFE      
+==================================================================================================
+ * Note: ALL(rem)* means even attending every remaining class stays below 75.0%.
+
+ BENNETT UNIVERSITY ALERTS & KEY DEADLINES:
+  [!] DEBAR RISK - 2026ENVS151 (Environmental Studies): Max possible is 72.7% (needs 1 extra/remedial class(es) or condonation).
+  - 24-11-2026 (Holiday): Guru Nanak Jayanti
+  - 30-11-2026 (Deadline): Last Date to Apply for Attendance Condonation
+  - 01-12-2026 (Deadline): Last Date of Obtaining Feedback from Students
+  - 03-12-2026 (Milestone): Last Teaching Day For All Students
+  - 04-12-2026 (Deadline): Debarred List Published & Remedial/Extra Classes Start
+
+==================================================================================================
+ DETAILED SAFE-SKIP, RECOVERY & FUTURE PROJECTIONS (Target: 75.0%)
+==================================================================================================
+Code        | Now Skip | Now Need | Sem Max% | 100% Rem |  75% Rem |   0% Rem
+--------------------------------------------------------------------------------------------------
+2026ENVS151 |        0 |        2 |    72.7% |    72.7% |    72.7% |    63.6%
+2026EECE110 |        2 |        0 |    82.0% |    82.0% |    78.0% |    70.0%
+TREP101     |        0 |        0 |    81.8% |    81.8% |    81.8% |    72.7%
+2026CSAE101 |        7 |        0 |    90.0% |    90.0% |    86.0% |    76.0%
+2026MATH102 |        9 |        0 |    91.8% |    91.8% |    89.8% |    81.6%
+2026FSWD100 |        2 |        0 |    92.3% |    92.3% |    92.3% |    76.9%
+2026CSAE100 |        8 |        0 |    93.0% |    93.0% |    90.7% |    81.4%
+SPLA101     |        0 |        0 |   100.0% |   100.0% |   100.0% |     0.0%
+
+==================================================================================================
+ SUBJECT PRIORITY RANKING (MOST URGENT FIRST)
+==================================================================================================
+ #1. 2026ENVS151 (Environmental Studies I) - 70.0% [DEBAR RISK]
+     Advice: Cannot reach 75% in regular classes (max 72.7%). Attend all 1 left & apply for condonation / 1 extra class(es).
+ #2. 2026EECE110 (Introduction to Electrical and Electronics Engineering) - 79.5% [BORDERLINE]
+     Advice: Just above 75%. Can leave 3 by semester end (must attend 3 of 6).
+ #3. TREP101 (Transdisciplinary Research Entrepreneurship and Project (TREP)) - 80.0% [SAFE]
+     Advice: Comfortable! Can safely leave 0 of 1 remaining class(es).
+ #4. 2026CSAE101 (Digital Design) - 88.4% [SAFE]
+     Advice: Comfortable! Can safely leave 7 of 7 remaining class(es).
+ #5. 2026MATH102 (Calculus) - 90.9% [SAFE]
+     Advice: Comfortable! Can safely leave 5 of 5 remaining class(es).
+ #6. 2026FSWD100 (Web Development) - 90.9% [SAFE]
+     Advice: Comfortable! Can safely leave 2 of 2 remaining class(es).
+ #7. 2026CSAE100 (Computational Thinking and Programming) - 92.1% [SAFE]
+     Advice: Comfortable! Can safely leave 5 of 5 remaining class(es).
+ #8. SPLA101 (Sports-I: Basic Sports Training Fundamentals & Skills) - 0.0% [NO DATA]
+     Advice: No classes conducted or scheduled yet.
+
+==================================================================================================
+ SCENARIO COMPARISON (OVERALL SEMESTER PROJECTION)
+==================================================================================================
+ - Attend 100% of Remaining    : Overall  88.2% (201/228)  | Safe: 7/8 | At-Risk: 2026ENVS151
+ - Attend 85% of Remaining     : Overall  86.4% (197/228)  | Safe: 7/8 | At-Risk: 2026ENVS151
+ - Attend 75% of Remaining     : Overall  85.5% (195/228)  | Safe: 7/8 | At-Risk: 2026ENVS151
+ - Attend 50% of Remaining     : Overall  81.1% (185/228)  | Safe: 5/8 | At-Risk: 2026ENVS151, SPLA101, TREP101
+==================================================================================================
